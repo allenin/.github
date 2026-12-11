@@ -32,10 +32,23 @@ AllenIn is a small, senior team working with AI agents, without the bloat or ove
 - [AllenIn homepage](https://allenin.com)
 - [About AllenIn](https://allenin.com/about)
 - [STR address identification guide](https://allenin.com/str-address-identification)
+- [Airbnb and Vrbo registration monitoring for cities](https://allenin.com/airbnb-vrbo-monitoring-for-cities)
+- [STR compliance RFP checklist for cities and counties](https://allenin.com/str-compliance-rfp-checklist)
+- [Lodging tax recovery for cities and counties](https://allenin.com/str-lodging-tax-recovery)
+- [Complaint hotlines for cities and counties](https://allenin.com/str-complaint-hotline)
+- [AI in STR compliance](https://allenin.com/ai-in-str-compliance)
+- [State rules on STR registration](https://allenin.com/state-str-registration-rules)
 - [Granicus Host Compliance alternatives](https://allenin.com/granicus-host-compliance-alternatives)
 - [STR compliance software for small towns and counties](https://allenin.com/str-compliance-software-small-towns-counties)
 - [STR compliance software for mid-size cities](https://allenin.com/str-compliance-software-mid-size-cities)
 - [STR compliance vendors for local governments](https://allenin.com/str-compliance-vendors-local-government)
+
+## Elsewhere
+
+- [AllenIn on G2](https://www.g2.com/products/allenin/reviews)
+- [AllenIn on SourceForge](https://sourceforge.net/software/product/AllenIn/)
+- [AllenIn on Wellfound](https://wellfound.com/company/allenin)
+- [AllenIn on F6S](https://www.f6s.com/allenin)
 
 ## Contact
 
