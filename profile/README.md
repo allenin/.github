@@ -46,6 +46,9 @@ AllenIn is a small, senior team working with AI agents, without the bloat or ove
 ## Elsewhere
 
 - [AllenIn on G2](https://www.g2.com/products/allenin/reviews)
+- [AllenIn on Capterra](https://www.capterra.com/p/10312352/AllenIn/)
+- [AllenIn on GetApp](https://www.getapp.com/all-software/a/allenin/)
+- [AllenIn on Software Advice](https://www.softwareadvice.com/product/819889-AllenIn/)
 - [AllenIn on SourceForge](https://sourceforge.net/software/product/AllenIn/)
 - [AllenIn on Wellfound](https://wellfound.com/company/allenin)
 - [AllenIn on F6S](https://www.f6s.com/allenin)
