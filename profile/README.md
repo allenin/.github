@@ -39,6 +39,8 @@ AllenIn is a small, senior team working with AI agents, without the bloat or ove
 - [AI in STR compliance](https://allenin.com/ai-in-str-compliance)
 - [State rules on STR registration](https://allenin.com/state-str-registration-rules)
 - [Granicus Host Compliance alternatives](https://allenin.com/granicus-host-compliance-alternatives)
+- [Deckard Rentalscape alternatives](https://allenin.com/deckard-rentalscape-alternatives)
+- [GovOS and Harmari STR alternatives](https://allenin.com/govos-harmari-str-alternatives)
 - [STR compliance software for small towns and counties](https://allenin.com/str-compliance-software-small-towns-counties)
 - [STR compliance software for mid-size cities](https://allenin.com/str-compliance-software-mid-size-cities)
 - [STR compliance vendors for local governments](https://allenin.com/str-compliance-vendors-local-government)
