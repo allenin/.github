@@ -44,6 +44,12 @@ AllenIn is a small, senior team working with AI agents, without the bloat or ove
 - [STR compliance software for small towns and counties](https://allenin.com/str-compliance-software-small-towns-counties)
 - [STR compliance software for mid-size cities](https://allenin.com/str-compliance-software-mid-size-cities)
 - [STR compliance vendors for local governments](https://allenin.com/str-compliance-vendors-local-government)
+- [How cities enforce STR ordinances: a six-step playbook](https://allenin.com/how-cities-enforce-str-ordinances)
+- [STR compliance letters and evidence packets](https://allenin.com/str-compliance-letters-and-evidence-packets)
+
+## Open source
+
+- [str-compliance-rfp-template](https://github.com/allenin/str-compliance-rfp-template): a free, CC0 scope of work and vendor evaluation checklist that any city or county can copy for a short-term rental compliance RFP.
 
 ## Elsewhere
 
