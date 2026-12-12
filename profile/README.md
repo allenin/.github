@@ -53,6 +53,13 @@ AllenIn is a small, senior team working with AI agents, without the bloat or ove
 
 - [str-compliance-rfp-template](https://github.com/allenin/str-compliance-rfp-template): a free, CC0 scope of work and vendor evaluation checklist that any city or county can copy for a short-term rental compliance RFP.
 - [str-ordinance-evidence-checklist](https://github.com/allenin/str-ordinance-evidence-checklist): a free, CC0 evidence packet checklist, permit audit reconciliation checklist and compliance letter templates for city and county code enforcement.
+- [municipal-str-benchmark-data](https://github.com/allenin/municipal-str-benchmark-data): a free, CC0 dataset of aggregate public short-term rental listing counts for 36 cities, towns and counties (snapshots December 4 to 11, 2026). Counts only, with methodology and caveats.
+
+## Free tools
+
+- [Municipal STR lodging tax (TOT) estimator](https://allenin.com/str-lodging-tax-calculator): a browser-only planning tool for city and county staff. Nothing is sent or stored.
+- [12-point STR ordinance enforceability grader](https://allenin.com/str-ordinance-grader): a browser-only self-assessment that scores an STR ordinance and copies a gap memo for a council or attorney. Not legal advice.
+- [Municipal STR benchmark data](https://allenin.com/municipal-str-benchmark-data): aggregate listing counts across 36 cities, towns and counties.
 
 ## Elsewhere
 
