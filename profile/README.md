@@ -25,7 +25,18 @@ Every city or county gets a free custom interactive STR map before any contract.
 
 > You pay nothing while we build what you want. You only pay if you decide to go with us.
 
-AllenIn is a small, senior team working with AI agents, without the bloat or overhead associated with traditional companies.
+AllenIn is a senior team of AI specialists with deep roots in compliance, without the bloat or overhead associated with traditional companies.
+
+## Walkthrough videos
+
+- [AllenIn on YouTube (@allenintel)](https://www.youtube.com/@allenintel)
+- [How AllenIn Works: Short-Term Rental Compliance (full playlist, Parts 1 to 6)](https://www.youtube.com/playlist?list=PLOPMbphuBCl4)
+  1. [Part 1: Listing monitoring](https://youtu.be/uzhOR5GnLbQ)
+  2. [Part 2: Registration and permit matching](https://youtu.be/KGLeUwJZHEg)
+  3. [Part 3: Lodging tax recovery support](https://youtu.be/BX1sSc79cic)
+  4. [Part 4: Evidence reports](https://youtu.be/XEIbZYXBugY)
+  5. [Part 5: Complaint hotline](https://youtu.be/H9kRwB4Sxms)
+  6. [Part 6: Compliance letters](https://youtu.be/svrUKF0UF90)
 
 ## Guides
 
@@ -70,6 +81,8 @@ AllenIn is a small, senior team working with AI agents, without the bloat or ove
 - [AllenIn on SourceForge](https://sourceforge.net/software/product/AllenIn/)
 - [AllenIn on Wellfound](https://wellfound.com/company/allenin)
 - [AllenIn on F6S](https://www.f6s.com/allenin)
+- [AllenIn on SaaSHub](https://www.saashub.com/allenin)
+- [AllenIn on YouTube](https://www.youtube.com/@allenintel)
 
 ## Contact
 
